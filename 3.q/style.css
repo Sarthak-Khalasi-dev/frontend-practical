@@ -1,0 +1,28 @@
+*{
+    margin: 0;
+    padding: 0;
+    
+}
+@media (max-width: 599px) {
+    body{
+        background-color: lightgreen;
+       
+        
+
+    }
+   
+}
+@media ( max-width: 900px),(min-width: 600px) {
+    body{
+        background-color: lightyellow;
+        
+    }
+    
+}
+@media (min-width: 901px) {
+    body{
+        background-color: lightblue;
+        
+    }
+    
+}
